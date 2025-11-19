@@ -1,0 +1,12 @@
+[package]
+name = "btc_decoder"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+bitcoin = { version = "0.32", features = ["serde"] }
+
+hex = "0.4"
+
+serde_json = "1.0"
